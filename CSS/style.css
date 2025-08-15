@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial;
+}
+
+.header{
+    width: 100%;
+    height: 25vh;
+    color: rgb(5, 102, 248);
+    text-align: center;
+    padding-top: 50px;
+    h1{
+        font-size: 35px;
+    }
+    p{
+        color: gray;
+    }
+}
+
+.container{
+    width: 90%;
+    
+}
+.card{
+    width: 25%;
+    background-color: antiquewhite;
+}
+
+
+
+.cards{
+    /* background-color: #9966cc; */
+    padding: 40px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+ul{
+    padding: 20px;
+    color: gray;
+}
+
+.card{
+    width: 25%;
+    padding:30px ;
+    margin: 5px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    transition: all .5s ease;
+    .f-head{
+        
+        background-color: rgb(64, 64, 234);
+    }
+    h4{
+        width: 100%;
+        color: aliceblue;
+        background-color: blue;
+        padding: 10px;
+    }
+    p{
+        color: white;
+        padding: 20px;
+        background-color: rgb(63, 61, 61);
+        border-radius: 10px;
+        margin: 20px 0px;
+    }
+
+           button{
+            color:rgb(11, 118, 218);
+            padding: 10px;
+            border-radius: 40px;
+            border-color: rgb(19, 45, 242);
+            transition: transform .5s ease;
+   
+        }
+
+            button:hover{
+    transform: translateY(-10px);
+   background-color: rgb(11, 118, 218);
+   color: white;
+ 
+}
+    }
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 1px 1px 1px 1px rgb(199, 199, 199);
+}
+
+
+.footer{
+    margin: 50px;
+    width: 80%;
+    border: 1px solid grey;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px gainsboro;
+    margin: auto;
+    padding: 50px;
+    h2{
+        color: rgb(8, 40, 126);
+        font-size: 25px;
+    }
+    p{
+        color: gray;
+        font-size: 15px;
+    }
+}
+
+.f-home{
+    width: 70%;
+    margin: auto;
+    padding: 30px;
+    background-color: aliceblue;
+    height: 15vh;
+}
